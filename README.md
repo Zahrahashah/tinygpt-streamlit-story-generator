@@ -9,7 +9,7 @@ A lightweight Streamlit app powered by a custom `TinyGPT` language model trained
 - **Reported Training Results:** Training loss `2.5385`, Validation loss `2.5052`, Perplexity `12.25`
 
 ## Generation Method
-User ideas are automatically formatted into a TinyStories-style opening (`"Once upon a time, <idea>."`) and decoded with `temperature=0.7`, `top_k=50`, `top_p=0.9`, and `repetition_penalty=1.15`, stopping at `[EOS]`.
+User ideas are automatically formatted into a TinyStories-style opening (`"Once upon a time, there was <idea>."`) and decoded with `temperature=0.7`, `top_k=50`, `top_p=0.9`, and `repetition_penalty=1.15`, stopping at `[EOS]`.
 
 ## Run Locally
 ```bash

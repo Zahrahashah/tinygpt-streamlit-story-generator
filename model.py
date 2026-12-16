@@ -95,11 +95,15 @@ def load_model_and_tokenizer(
 def format_tinystories_prompt(idea: str) -> str:
     text = idea.strip()
     if not text:
-        return "Once upon a time,"
-    if not text.lower().startswith("once upon a time"):
+        return "Once upon a time, there was"
+    lower = text.lower()
+    if not lower.startswith("once upon a time"):
         if text[:2] in ("A ", "An") or text[:4] == "The ":
             text = text[0].lower() + text[1:]
-        text = f"Once upon a time, {text}"
+        if lower.startswith("there was ") or lower.startswith("there were "):
+            text = f"Once upon a time, {text}"
+        else:
+            text = f"Once upon a time, there was {text}"
     if text[-1] not in ".!?":
         text += "."
     return text
