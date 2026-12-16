@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+
+# Large training artifacts (not needed for inference / exceed GitHub limits)
+*.bin
+checkpoints/chunk_order_pass_*.npy
+latest_checkpoint.pth
